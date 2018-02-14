@@ -56,6 +56,6 @@ The mods are are here to help everyone. One at a time.
 Thank you !!
 from the USC Moderator Team
 
-<center> **Joined Us **
-**Universe Steemit Community Server **
-**https://discord.gg/bzAewF**</center>
+<center> Joined Us
+Universe Steemit Community Server
+https://discord.gg/bzAewF</center>
